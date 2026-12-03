@@ -1,0 +1,10 @@
+PASS: unity without compression
+PASS: Mix 0 is dry
+PASS: 0 Hz disables compression
+PASS: MakeUp +12 dB
+30 Hz output change: -8.17508, -9.28699, -9.44247 dB
+PASS: 2/4/8 ratios increase compression
+PASS: 5 kHz substantially unaffected
+PASS: sub-Hz stability
+Exit: 0
+DSP only, Linux g++; Windows VST3 build not executed.
