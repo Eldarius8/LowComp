@@ -13,7 +13,7 @@ public:
  void paint(juce::Graphics& g) override {
   g.fillAll(juce::Colour(0xff171d25)); g.setColour(juce::Colours::white);
   g.setFont(24.0f); g.drawText("LOWCOMP",20,12,240,32,juce::Justification::left);
-  g.setFont(13.0f); g.drawText("Low-band compressor | Attack 0.3 ms | Release 80 ms",20,48,540,22,juce::Justification::left);
+  g.setFont(13.0f); g.drawText("LowComp 1.2 | LR4 | Attack 0.3 ms | Release 80 ms",20,48,540,22,juce::Justification::left);
  }
 };
 class Processor : public juce::AudioProcessor {
@@ -25,7 +25,7 @@ class Processor : public juce::AudioProcessor {
   l.add(std::make_unique<AudioParameterFloat>(ParameterID{"freq",1},"Frequency",NormalisableRange<float>(0,250,0.1f),120));
   l.add(std::make_unique<AudioParameterFloat>(ParameterID{"threshold",1},"Threshold",NormalisableRange<float>(-60,0,0.1f),-24));
   l.add(std::make_unique<AudioParameterChoice>(ParameterID{"ratio",1},"Ratio",StringArray{"2:1","4:1","8:1"},1));
-  l.add(std::make_unique<AudioParameterFloat>(ParameterID{"makeup",1},"MakeUp",NormalisableRange<float>(0,24,0.1f),0));
+  l.add(std::make_unique<AudioParameterFloat>(ParameterID{"makeup",1},"MakeUp",NormalisableRange<float>(0,60,0.1f),0));
   l.add(std::make_unique<AudioParameterFloat>(ParameterID{"mix",1},"Mix",NormalisableRange<float>(0,100,0.1f),100));
   // Append to keep existing parameter order and IDs unchanged.
   l.add(std::make_unique<AudioParameterFloat>(ParameterID{"input",1},"Input Gain",NormalisableRange<float>(-20,20,0.1f),0));
