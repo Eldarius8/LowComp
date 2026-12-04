@@ -1,0 +1,3 @@
+LowComp 1.1.0
+Input Gain: -20 to +20 dB, default 0. Applied only to the selected low band before compressor detection and gain reduction. Dry is unchanged. At Frequency=0 the low band is disabled. Double click Input Gain to reset to 0 dB. Existing parameter IDs and plugin IDs unchanged.
+Upload Source/DSP.h, Source/Plugin.cpp, tests/test.cpp, CMakeLists.txt, TEST_RESULTS.txt to the matching paths in your repository. Then run Windows VST3 in Actions.

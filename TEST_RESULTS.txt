@@ -6,5 +6,10 @@ PASS: MakeUp +12 dB
 PASS: 2/4/8 ratios increase compression
 PASS: 5 kHz substantially unaffected
 PASS: sub-Hz stability
-Exit: 0
-DSP only, Linux g++; Windows VST3 build not executed.
+PASS: Input +20 dB on low band
+PASS: Input -20 dB on low band
+PASS: Input gain leaves high band unchanged
+PASS: Input gain does not affect dry
+PASS: Input gain inactive at 0 Hz
+
+DSP tests run on Linux. Windows build and DAW testing not performed for v1.1.0.
